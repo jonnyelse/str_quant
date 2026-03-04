@@ -1,7 +1,9 @@
 <!-- dx-header -->
-# EH_merge (DNAnexus Platform App)
+# str_quant (DNAnexus Platform App)
 
-Will, given a folder of compressed eh vcfs will merge and generate qc
+Reads a multi-allelic GWAS of short tandem repeats against quantitative traits using
+the method of jiang et al. "Association Analysis and Meta-Analysis of Multi-Allelic 
+Variants for Large-Scale Sequence Data" adapted to STRs
 
 This is the source code for an app that runs on the DNAnexus Platform.
 For more information about how to run or modify it, see
