@@ -1,0 +1,14 @@
+# system
+.DS_Store
+Thumbs.db
+
+# python
+__pycache__/
+*.pyc
+
+# R
+.Rhistory
+.RData
+
+# logs
+*.log
